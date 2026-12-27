@@ -1,8 +1,8 @@
 # Katakis Redux
 
-A fan modification of **Katakis**, the C64 shoot 'em up by Manfred Trenz and Andreas Escher, with music by Chris Huelsbeck (Rainbow Arts, 1988).
-It runs on an unmodified PAL Commodore 64 from an EasyFlash cartridge, on MiSTer and in VICE. The levels, enemy waves and music are those of 1988.
-The bosses, explosions, animation, light and controls are new or reworked, and faults of the original are repaired.
+A mod of **Katakis**, the greatest C64 shmup by Manfred Trenz and Andreas Escher, with epic music by Chris Huelsbeck (Rainbow Arts, 1988).
+Tested on a stock PAL Commodore 64 (EasyFlash cartridge), FPGA and VICE. The levels, enemy waves and music mostly original.
+Bosses, explosions, animation, light and controls are new or reworked, with original bugs fixed.
 
 <p align="center"><img src="images/title.png" width="640" alt="Title screen of Katakis Redux"></p>
 
@@ -12,7 +12,7 @@ Work in progress. This page shows the state of the game, there is nothing to dow
 
 ## Plasma fire
 
-Bosses burn away completely in plasma fire: 58 pictures from a fluid simulation, shown on up to 35 sprites. The fire lights up your ship as well.
+Bosses burn away completely in plasma fire: 58 pictures from a fluid simulation, using 35 sprites. The fire lights up your ship.
 
 <p align="center">
 <img src="images/plasma_level01.gif" width="400" alt="The boss of level 1 burns away">
@@ -26,8 +26,8 @@ Bosses burn away completely in plasma fire: 58 pictures from a fluid simulation,
 
 ## Bosses
 
-All twelve bosses have new moving parts, up to 12 pictures of movement each. Most of them sway, change height, aim at your ship and fire three shots at once.
-As they weaken they lose their armour in three stages, and gears, fans and circuit boards show underneath.
+All twelve bosses have moving parts, up to 12 frames of movement each. Bosses are generally harder to beat.
+As they take damage they lose armour in three stages.
 
 <table>
 <tr>
@@ -54,7 +54,7 @@ As they weaken they lose their armour in three stages, and gears, fans and circu
 
 ## Levels
 
-The drawings of 1988 stay, and now they move: current runs through wires, lamps blink, lava glows, scrap burns, ice glints.
+Level art is mostly the same but enhanced with animation.
 
 <table>
 <tr>
@@ -79,44 +79,40 @@ The drawings of 1988 stay, and now they move: current runs through wires, lamps 
 </tr>
 </table>
 
-## Changes at a glance
+## Changes
 
 **Ship and controls**
 - Turns further when it climbs or dives, with light and shadow from a 3D model
-- An enemy costs you the ship only where dots of both pictures really meet, no longer when their frames overlap
-- Starts slower and gets faster in small steps, one per "S"
-- A hit ship wails, coughs and falls in a trail of burning smoke, with a siren that runs down in pitch and a crackling electric arc
+- More precise collision detection
+- More balanced speed-up
+- Your ship crashing is more dramatic
 
 **Pickups and satellite**
 - The pickup carrier is a spinning metal ball with glowing plates
-- The nose cone destroys the carrier and leaves the pickup for you
-- The smart bomb spares pickups
-- A new satellite flies to the ship and docks by itself, and its second stage turns smoothly
+- A new weapon flies to the ship and docks by itself, some enhanced animations.
 
 **Explosions**
-- Enemies burst into their own pixels, in the style of Dropzone, Defender and Berzerk, with a flash at the centre and debris that slowly goes out
-- Cannons and other large ground enemies burn in plasma fire that turns to smoke
+- Enemies explode into their own pixels, like Dropzone, Defender 
+- Cannons and other large ground enemies get plasma / fire
 
 **Enemies and landscape**
-- More pictures of movement for most enemies: walkers, meteors, ships, missiles, capsules
-- Moving light in all 12 levels
-- The dark cave wall of level 11 lets ship, enemies and shots stand out
+- More aninmation frames most enemies: walkers, meteors, ships, missiles, capsules
+- Moving light effects
+- The dark cave wall of level 11 has better visual contrast
 
 **Title and ending**
-- Both aliens beside the logo move
+- Aliens animated
 - The space station of the ending burns away in plasma fire, and the credits scroll over three layers of stars
 
 **Speed and picture**
-- A level loads in about 0.4 seconds, from disk it took about 14
-- The line between playfield and panel no longer flickers, and bosses no longer tear sideways
-- Stray characters in the background are repaired while the game runs
-- The landscape fades to black and back in clean colours when a ship is lost. In 1988 it broke up into noise
+- Level loads in about 0.4 seconds
+- The line between playfield and panel no longer flickers, eliminated boss tearing
+- Stray characters in the background repaired during runtime
+- The landscape fades to black and back in clean colours when a ship is lost. Original had noise.
 
-**Repaired faults of 1988**
+**Fixed bugs+*
 - Enemies that turned into a box of noise at a wall
-- The credits that could hang, and F1 that stopped working after them
-- A cannon that flashed up in the spinning ship of level 5
-- A boss fight that could crash
+- A boss fight crashes (rare, but happened)
 
 Everything else, with numbers: [CHANGES.md](CHANGES.md).
 
@@ -126,7 +122,6 @@ Everything else, with numbers: [CHANGES.md](CHANGES.md).
 |---|---|
 | Machine | Commodore 64, PAL. On NTSC everything runs 20% faster, as in the original |
 | Cartridge | EasyFlash, 1 MB |
-| Joystick | As in the original |
 | Players | 1, 2, or 2 as a team |
 
 ## Rights
