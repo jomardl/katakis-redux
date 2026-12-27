@@ -1,6 +1,6 @@
 # Every change in Katakis Redux
 
-Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v57, 27 December 2026. The numbers in brackets are the version in
+Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v58, 27 December 2026. The numbers in brackets are the version in
 which a change first appeared. "Cartridge" marks what only the EasyFlash version has.
 
 ## Cartridge
@@ -15,6 +15,8 @@ which a change first appeared. "Cartridge" marks what only the EasyFlash version
 - Both aliens beside the logo move. They were still pictures. (v28, cartridge)
 - The line "1988 RAINBOW ARTS" is gone, only stars there. The line with Manfred Trenz and Andreas Escher, and both emblems, stay. v28 to v56
   had another line in its place. (v57)
+- "JOE DL 2026" beside REDUX, and a line for the composer: "MUSIC BY CHRIS HUELSBECK". (v58)
+- JOE DL leads the high score list when the game starts, with 5,000 points. RAINBOW and ARTS follow as before. (v58)
 
 ## Ship
 
@@ -360,6 +362,12 @@ In level 1 all pickup carriers also held the same pickup. Now they move, and the
   The program that switches the shapes started too late on certain screen lines. It now starts one line earlier and waits more precisely.
   Compared dot by dot: 0 faults in 300 frames for each of the twelve bosses.
 - The scroll step every 8 pixels takes about 4,000 processor cycles less. That is what makes room for the effects. (v1, cartridge)
+- **No more straight row of dots at the top of the stars.** The picture changes from the score line to the landscape on one exact screen line. When the
+  program was busy, about one picture in a hundred changed too late, and the first line of the landscape showed the wrong characters. Easy to see
+  in space, at the start of level 2. It was in the original too. The program now starts one line earlier and waits for the right moment:
+  0 late in 4,500 pictures of levels 2, 5 and 8. (v58, cartridge)
+- **Music starts at once in levels 3, 7 and 11.** They share a song whose first 5.5 seconds were silent, in the original too. The song now
+  starts where you can hear it, the notes are unchanged. (v58)
 - Music is the original's. The ship is slower than in 1988 on purpose, see Ship.
 
 ## Fixed faults of the original
@@ -405,6 +413,13 @@ The first ones were found in a test on MiSTer and a real C64:
 - **Shooting a new enemy in its very first frame could crash the game** in the levels with burning cannons (1, 5, 7 and 12). (since v15)
 - **Bosses stumbled:** for a moment the picture tore and the fight ran at half speed, up to 37 times per minute and a half of play. Same cause as the slow title. Seen in levels
   3, 6, 7, 8, 10 and 11, gone in the same test afterwards. (since v41)
+
+Repaired in v58:
+
+- **Entering a name in the high score list crashed the game** if a boss had burned before. The plasma fire uses memory that the system needs for the
+  keyboard. The title screen now puts the right values back. (since about v32)
+- **A rare freeze in crowded levels, seen in level 12.** An enemy that left the screen at the bottom could take the registers of the graphics chip for one
+  of your shots and "explode" there, which switched the picture off. Now nothing below the playfield counts as a hit. (from 1988)
 
 Earlier ones:
 
