@@ -1,23 +1,16 @@
 # Every change in Katakis Redux
 
-Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v59, 27 December 2026. The numbers in brackets are the version in
+Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v59, 28 December 2026. The numbers in brackets are the version in
 which a change first appeared. "Cartridge" marks what only the EasyFlash version has.
 
 ## Cartridge
 
-- Runs from an EasyFlash cartridge of 1 MB (1015 KB used). No disk, no disk drive. (v1)
-- A level loads in about 0.4 seconds. From disk it took about 14. (v1)
-- The disk version can still be built, with most of the fixes but without the effects marked "cartridge".
+- Runs from an EasyFlash cartridge of 1 MB (all 1024 KB used). Working on disk version and Tapecart maybe.
+- The disk version will lack effects marked "cartridge".
 
 ## Title screen
 
-- The original screen and layout are back, with REDUX in small slanted letters under the S of KATAKIS. (v28)
-- Both aliens beside the logo move. They were still pictures. (v28, cartridge)
-- The line "1988 RAINBOW ARTS" is gone, only stars there. The line with Manfred Trenz and Andreas Escher, and both emblems, stay. v28 to v56
-  had another line in its place. (v57)
-- A line for the composer: "MUSIC BY CHRIS HUELSBECK". (v58)
-- "JOE DL 2026" in small grey letters in the bottom right corner. (v59, cartridge)
-- JOE DL leads the high score list when the game starts, with 5,000 points. RAINBOW and ARTS follow as before. (v58)
+- Both aliens beside the logo move.
 
 ## Ship
 
@@ -25,43 +18,33 @@ which a change first appeared. "Cartridge" marks what only the EasyFlash version
 - New light and shadow on the hull, and its two halves change colour with the tilt: dark while climbing, bright while diving.
   Player 2 has its own set. (v10)
 - When it is hit: a siren wails, the ship tries to stay in the air, coughs twice, gives out, and drops into a plasma fireball.
-  About 3 seconds, music paused meanwhile. The original had a plain explosion. (v11 to v13, cartridge)
+  About 3 seconds, music paused. The original had a plain explosion. (v11 to v13, cartridge)
 - Falling, it trails burning smoke: 25 pictures from a fluid simulation. The two sprites of the ship keep one set of colours meanwhile, so no
   line shows between them. Before, flames in two colours sat on the tail. (v43)
 - The siren wails three times, each time lower, and then runs down until it is a growl (760 to 45 Hz). It replaces the beep of two notes. (v53)
 - With the siren you hear an electric arc: a 100 Hz buzz that breaks up at random into noise and silence, and a whoosh of fire at the hit,
   at each cough and for the fall. (v48, v50)
 - The jet engine sound is switched off for now. (v43)
-- Speed: slower than in 1988 on purpose, and it builds up in small steps. At the start and after a lost ship 1.5 pixels per frame
+- Speed: starts slower than original -- on purpose, and it builds up in small steps. At the start and after a lost ship 1.5 pixels per frame
   (75 per second on PAL). An orange "S" adds 0.25, up to 3 (150 per second) after six of them. A brown "S" takes 0.25 off, never below the
   start, as in 1988. There it was 2 at the start, 3 after the first "S" and 4 after the second (100, 150 and 200 per second). (v52, cartridge)
-- An enemy costs you the ship only where dots of the two pictures really meet. In 1988 the frames counted: an enemy behind the ship was
-  deadly from 5 pixels of overlap on, even if only empty corners met. Of 85 ships lost in v45, 35 had no dot touching. The rule can only
-  save you: where the original did not count a hit, there is still none. Bosses and landscape work as before. (v47, cartridge)
-- The craft that brings the pickups costs you the ship when it touches the ship itself, as in 1988. The nose cone destroys it, docked or
-  thrown, and what it carried stays for you to catch. The cone has to touch it dot by dot; in 1988 the frames counted. In v52 and v53 a
-  docked cone cost the ship too, taken back in v54. Loose pickups are safe to touch. (cartridge)
+- Accurate collision detection (v47 +)
 
 ## Pickups and satellite
 
 - The craft that brings the pickups is a spinning metal ball with glowing plates, see level 1. What it carries, how it flies and how much it takes are those of 1988. (v44, spin, size and pulse in v53)
-- The three pickups you catch have their drawings of 1988, aerials included. v47 to v51 had small lit balls there. You catch them with the
-  whole frame of the ship. (v52)
-- The yellow ball, the smart bomb, destroys all enemies and opens the orbs on the screen, but what an orb carries stays for you to catch,
-  and so do pickups that are already loose. In 1988 it destroyed them too. (v47, cartridge)
-- The satellite on the nose keeps its drawings and colours of 1988 in every stage. v48 had a small orb there, taken back in v50.
-- The second stage turns smoothly, in front of the ship and behind it: 8 pictures where 1988 had 4, two of them the same. The
+- The second powerup nose-cone turns smoothly, in front of the ship and behind it: 8 pictures where 1988 had 4, two of them the same. The
   three different ones of 1988 are still among them. The cartridge brings each picture in when it is needed, because the memory
   has room for 4. (v51)
-- A new satellite flies to the ship and docks by itself. In the original it drifted until you touched it or pressed SPACE.
-  Throwing it and calling it back work as before. (v8)
+- A new satellite flies to the ship and docks by itself. In the original it drifted until you touched it or pressed SPACE. I might add that back.
+  Throwing it and calling it back work as before. (v8+)
 - The speed pickup always makes you faster while you are at the lowest speed. In the original it could be "slower" there, which did
   nothing, so the pickup seemed broken. At higher speeds it is still random. (v18, cartridge)
 
 ## Explosions (cartridge, all levels)
 
-- Enemies burst into their own pixels, in the style of Dropzone, Defender and Berzerk. Every coloured dot gets its own speed. (v1)
-- A short white and yellow flash at the centre. (v3)
+- Enemies burst into their own pixels, in the style of Dropzone, Defender and Berzerk. Every coloured dot gets its own speed. (v1+)
+- A short white and yellow flash at the centre. (v3+)
 - The dots slow down, spread wider and go out one by one as dark debris. (v4)
 - Large bursts cover four sprites, and up to four large and four small ones run at once.
 - Cannons and other large ground enemies in levels 1, 5, 7 and 12 burn in plasma fire that turns to smoke. The two halves of the
@@ -70,7 +53,7 @@ which a change first appeared. "Cartridge" marks what only the EasyFlash version
   The whole boss burns away and nothing is left of it. (v6, v9, and the redrawn bosses since v34)
 - Kept as in the original, on purpose: the explosions of the walkers, the pickup carriers, and bosses that fly past while the level scrolls.
 
-## Bosses (cartridge, all twelve, v53 and v54)
+## Bosses (cartridge)
 
 - **They lose their armour as they weaken.** At 3/4, 1/2 and 1/4 of their strength the boss shakes, and a plate is gone. Under it
   are gears, fans, coils and circuit boards. The gears and fans turn. The living bosses have the same machinery under their skin. From the third stage
@@ -97,7 +80,7 @@ which a change first appeared. "Cartridge" marks what only the EasyFlash version
 Meteors, cannon, capsule, dart and boss are modelled in 3D, lit from the upper left, then reduced to C64 dots. (v28, capsule and dart again in v29)
 The star and the claw ship went back to the drawings of 1988 in v29, with extra pictures added. The 3D versions of v28 lost their shape at this size.
 
-| Enemy | Pictures before | Pictures now | What changed |
+| enemy |  before | now |  changed |
 |---|---|---|---|
 | Three-bladed star | 6 | 7 | Original drawings, one size added in between, so it grows and shrinks more evenly |
 | Capsule | 4 | 6 | Redrawn: a light ring swings up and down around the glowing ball, the outline stays the same |
@@ -173,7 +156,7 @@ In level 1 all pickup carriers also held the same pickup. Now they move, and the
 - The two halves of the large chip, the lightning and the shared enemies are still the original's.
 - Enemy waves, positions, speed, strength and collisions are those of the original.
 
-### Level 4 boss, the chip station (cartridge)
+### Level 4 boss, the chip fab (cartridge)
 
 - The drawing of 1988, with new moving parts in 12 pictures: the aerial turns, plasma rises in the three tubes, the ball of the gun charges, light runs over
   the dome, the gripper opens and closes and the coils of the engine glow. The original boss had one picture per sprite.
@@ -192,7 +175,7 @@ In level 1 all pickup carriers also held the same pickup. Now they move, and the
 - The red ball, the propeller and the biting skull already moved well and are unchanged. So are the cannons.
 - Enemy waves, positions, speed, strength and collisions are those of the original.
 
-### Level 5 boss, the dinosaur tank (cartridge)
+### Level 5 boss, the dinosaur thing (cartridge)
 
 - The drawing of 1988, with new moving parts in 12 pictures: the tracks run, ten wheels turn, and the jaw opens and closes. The eye glows red and follows the ship.
   The original boss had one picture per sprite.
@@ -212,7 +195,7 @@ In level 1 all pickup carriers also held the same pickup. Now they move, and the
 - The green machines with chains (first boss) and the spinning diamond are unchanged. The diamond already had 8 pictures.
 - Enemy waves, positions, speed, strength and collisions are those of the original.
 
-### Level 6 last boss, the alien (cartridge)
+### Level 6 last boss, green alien (cartridge)
 
 - The body is the drawing of 1988. The arms used to stand still and were cut off at the edge of the picture. Now eight tentacles with real tips sway
   like in water, in 12 pictures. The maw opens and closes in 12 pictures instead of 4.
@@ -233,7 +216,7 @@ In level 1 all pickup carriers also held the same pickup. Now they move, and the
 - The turning cannons and the missile's turn already moved well and are unchanged.
 - Enemy waves, positions, speed, strength and collisions are those of the original.
 
-### Level 7 boss, the armoured creature (cartridge)
+### Level 7 boss, mollusc (cartridge)
 
 - The drawing of 1988, with 12 pictures of movement: the legs paddle in a wave, the jaws work and the feelers sway.
 - The eye socket was empty. It has a red eye now that follows the ship and blinks.
@@ -252,7 +235,7 @@ In level 1 all pickup carriers also held the same pickup. Now they move, and the
 - The brains with legs, the jaws and the tadpoles already moved well and are unchanged.
 - Enemy waves, positions, speed, strength and collisions are those of the original.
 
-### Level 8 last boss, the living organ (cartridge)
+### Level 8 last boss, brain (cartridge)
 
 - The drawing of 1988. In the original only its colour changed. Now it beats like a heart in 12 pictures, two beats and a pause, and with every beat
   blood runs up and down through its arteries.
@@ -291,7 +274,7 @@ In level 1 all pickup carriers also held the same pickup. Now they move, and the
 - The yellow heads and the turning rings are unchanged.
 - Enemy waves, positions, speed, strength and collisions are those of the original.
 
-### Level 10 boss, the warrior with the beak (cartridge)
+### Level 10 boss, nemesis the warlock? (cartridge)
 
 - The drawing of 1988. The gun has 9 positions instead of 3, the head 7 instead of 3. The new ones are calculated from the old ones.
 - **The gun aims at your ship.** In 1988 it moved up and down without looking. The shots come out of the muzzle, wherever it points.
@@ -311,7 +294,7 @@ In level 1 all pickup carriers also held the same pickup. Now they move, and the
 - The turning ice stars, the rolling balls and the jaws are unchanged.
 - Enemy waves, positions, speed, strength and collisions are those of the original.
 
-### Level 11 boss, the gun platform with the clamp (cartridge)
+### Level 11 boss, the gun thing (cartridge)
 
 - The drawing of 1988. New: the clamp in the middle opens and snaps shut.
 - **The guns kick back in the very moment they fire**, in 5 steps. They take turns and aim at your ship.
@@ -331,7 +314,7 @@ In level 1 all pickup carriers also held the same pickup. Now they move, and the
 - The brains under glass are unchanged.
 - Enemy waves, positions, speed, strength and collisions are those of the original.
 
-### The last boss, the alien (cartridge)
+### The last boss, another alien (cartridge)
 
 - The drawing of 1988. The head moved between two positions, now there are pictures in between, and the horns, jaws and neck move with it.
 - **The second mouth shoots out and bites in the very moment it fires.** Its pictures are those of 1988.
@@ -384,7 +367,7 @@ In level 1 all pickup carriers also held the same pickup. Now they move, and the
   came back incomplete, and in level 3 45 dots were missing. Now only the colours change, in 8 steps, and the drawings stay whole.
   The noise of 1988 is still in v54. (v55, all levels, cartridge)
 
-## Faults of earlier Redux versions, repaired
+## Bugs in earlier Redux versions, fixed
 
 The first ones were found in a test on MiSTer and a real C64:
 
@@ -415,7 +398,7 @@ The first ones were found in a test on MiSTer and a real C64:
 - **Bosses stumbled:** for a moment the picture tore and the fight ran at half speed, up to 37 times per minute and a half of play. Same cause as the slow title. Seen in levels
   3, 6, 7, 8, 10 and 11, gone in the same test afterwards. (since v41)
 
-Repaired in v58:
+Fixed in v58:
 
 - **Entering a name in the high score list crashed the game** if a boss had burned before. The plasma fire uses memory that the system needs for the
   keyboard. The title screen now puts the right values back. (since about v32)
@@ -441,8 +424,8 @@ Earlier ones:
 
 ## Where the original is still ahead
 
-- High scores are kept until power-off. The disk version offers to save them.
-- On NTSC machines everything runs 20% faster than on PAL, as in the original.
+- High scores don't save yet
+- NTSC is blazingly too fast (I kind of like it)
 
 ## Compared with 1988, side by side (v43)
 
@@ -453,6 +436,3 @@ the number of enemies on screen agree. (That was v43. Since v52 the ship is slow
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1988 | 3.32 | 3.01 | 1.68 | 2.68 | 4.55 | 2.46 | 3.70 | 4.02 | 2.13 | 3.12 | 3.31 | 5.41 |
 | Redux | 3.26 | 3.12 | 1.85 | 2.60 | 4.67 | 2.46 | 3.70 | 4.11 | 2.06 | 3.02 | 3.31 | 5.31 |
-
-The small differences come from chance: which enemy the shots happen to hit.
-
