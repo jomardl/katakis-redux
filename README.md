@@ -79,6 +79,34 @@ Level art is mostly the same but enhanced with animation and other excess.
 </tr>
 </table>
 
+## 1988 and Redux, side by side
+
+The same spot in each level, with the map held still and the ship hidden. 1988 on the left, Redux on the right.
+
+<p align="center"><img src="images/compare_level01.gif" alt="Level 1, 1988 and Redux side by side"><br>1. Asteroids (new light and shadow, nothing moves in this landscape)</p>
+
+<p align="center"><img src="images/compare_level02.gif" alt="Level 2, 1988 and Redux side by side"><br>2. Space station</p>
+
+<p align="center"><img src="images/compare_level03.gif" alt="Level 3, 1988 and Redux side by side"><br>3. Pipe works</p>
+
+<p align="center"><img src="images/compare_level04.gif" alt="Level 4, 1988 and Redux side by side"><br>4. Circuit board</p>
+
+<p align="center"><img src="images/compare_level05.gif" alt="Level 5, 1988 and Redux side by side"><br>5. Junkyard</p>
+
+<p align="center"><img src="images/compare_level06.gif" alt="Level 6, 1988 and Redux side by side"><br>6. Giant spaceship</p>
+
+<p align="center"><img src="images/compare_level07.gif" alt="Level 7, 1988 and Redux side by side"><br>7. Machine world</p>
+
+<p align="center"><img src="images/compare_level08.gif" alt="Level 8, 1988 and Redux side by side"><br>8. Living cave</p>
+
+<p align="center"><img src="images/compare_level09.gif" alt="Level 9, 1988 and Redux side by side"><br>9. Machine city</p>
+
+<p align="center"><img src="images/compare_level10.gif" alt="Level 10, 1988 and Redux side by side"><br>10. Lava cave</p>
+
+<p align="center"><img src="images/compare_level11.gif" alt="Level 11, 1988 and Redux side by side"><br>11. Ice cave</p>
+
+<p align="center"><img src="images/compare_level12.gif" alt="Level 12, 1988 and Redux side by side"><br>12. The hive</p>
+
 ## Changes
 
 **Ship and controls**
