@@ -1,6 +1,6 @@
 # Every change in Katakis Redux
 
-Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v58, 27 December 2026. The numbers in brackets are the version in
+Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v59, 27 December 2026. The numbers in brackets are the version in
 which a change first appeared. "Cartridge" marks what only the EasyFlash version has.
 
 ## Cartridge
@@ -15,7 +15,8 @@ which a change first appeared. "Cartridge" marks what only the EasyFlash version
 - Both aliens beside the logo move. They were still pictures. (v28, cartridge)
 - The line "1988 RAINBOW ARTS" is gone, only stars there. The line with Manfred Trenz and Andreas Escher, and both emblems, stay. v28 to v56
   had another line in its place. (v57)
-- "JOE DL 2026" beside REDUX, and a line for the composer: "MUSIC BY CHRIS HUELSBECK". (v58)
+- A line for the composer: "MUSIC BY CHRIS HUELSBECK". (v58)
+- "JOE DL 2026" in small grey letters in the bottom right corner. (v59, cartridge)
 - JOE DL leads the high score list when the game starts, with 5,000 points. RAINBOW and ARTS follow as before. (v58)
 
 ## Ship
