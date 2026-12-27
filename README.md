@@ -32,29 +32,29 @@ As they take damage they lose armour in three stages.
 <table>
 <tr>
 <td align="center"><img src="images/boss01.png" width="280" alt="Level 1: The machine with the reactor"><br>1. The machine with the reactor</td>
-<td align="center"><img src="images/boss02.png" width="280" alt="Level 2: The walker with the sickle"><br>2. The walker with the sickle</td>
-<td align="center"><img src="images/boss03.png" width="280" alt="Level 3: The fish"><br>3. The fish</td>
+<td align="center"><img src="images/boss02.png" width="280" alt="Level 2: The walker with the sickle"><br>2. Crab robot thing</td>
+<td align="center"><img src="images/boss03.png" width="280" alt="Level 3: The fish"><br>3. Salmon Rushdi</td>
 </tr>
 <tr>
-<td align="center"><img src="images/boss04.png" width="280" alt="Level 4: The chip station"><br>4. The chip station</td>
-<td align="center"><img src="images/boss05.png" width="280" alt="Level 5: The dinosaur tank"><br>5. The dinosaur tank</td>
-<td align="center"><img src="images/boss06.png" width="280" alt="Level 6: The alien with eight tentacles"><br>6. The alien with eight tentacles</td>
+<td align="center"><img src="images/boss04.png" width="280" alt="Level 4: The chip station"><br>4. The chip fab</td>
+<td align="center"><img src="images/boss05.png" width="280" alt="Level 5: The dinosaur tank"><br>5. The dinosaur tank?</td>
+<td align="center"><img src="images/boss06.png" width="280" alt="Level 6: The alien with eight tentacles"><br>6. Half-assed alien (I might tweak this one)</td>
 </tr>
 <tr>
-<td align="center"><img src="images/boss07.png" width="280" alt="Level 7: The armoured creature"><br>7. The armoured creature</td>
-<td align="center"><img src="images/boss08.png" width="280" alt="Level 8: The living organ"><br>8. The living organ</td>
+<td align="center"><img src="images/boss07.png" width="280" alt="Level 7: The armoured creature"><br>7. Another mollusc!</td>
+<td align="center"><img src="images/boss08.png" width="280" alt="Level 8: The living organ"><br>8. Brain monster</td>
 <td align="center"><img src="images/boss09.png" width="280" alt="Level 9: The two heads"><br>9. The two heads</td>
 </tr>
 <tr>
-<td align="center"><img src="images/boss10.png" width="280" alt="Level 10: The warrior with the beak"><br>10. The warrior with the beak</td>
+<td align="center"><img src="images/boss10.png" width="280" alt="Level 10: The warrior with the beak"><br>10. Nemesis the warlock?</td>
 <td align="center"><img src="images/boss11.png" width="280" alt="Level 11: The gun platform"><br>11. The gun platform</td>
-<td align="center"><img src="images/boss12.png" width="280" alt="Level 12: The last alien"><br>12. The last alien</td>
+<td align="center"><img src="images/boss12.png" width="280" alt="Level 12: The last alien"><br>12. Final boss</td>
 </tr>
 </table>
 
 ## Levels
 
-Level art is mostly the same but enhanced with animation.
+Level art is mostly the same but enhanced with animation and other excess.
 
 <table>
 <tr>
