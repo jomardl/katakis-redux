@@ -89,7 +89,9 @@ The same spot in each level, with the map held still and the ship hidden. 1988 o
 
 <p align="center"><img src="images/compare_level03.gif" alt="Level 3, 1988 and Redux side by side"><br>3. Pipe works</p>
 
-<p align="center"><img src="images/compare_level04.gif" alt="Level 4, 1988 and Redux side by side"><br>4. Circuit board</p>
+<p align="center"><img src="images/compare_level04.gif" alt="Level 4, 1988 and Redux side by side"><br>4. Circuit board: the chips are now the MOS 6510 and 6581 of the C64</p>
+
+<p align="center"><img src="images/compare_level04b.gif" alt="Level 4 further on, 1988 and Redux side by side"><br>4. Circuit board, further on: MOS 6569 and 6526</p>
 
 <p align="center"><img src="images/compare_level05.gif" alt="Level 5, 1988 and Redux side by side"><br>5. Junkyard</p>
 
