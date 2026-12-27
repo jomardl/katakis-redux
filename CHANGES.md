@@ -1,6 +1,6 @@
 # Every change in Katakis Redux
 
-Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v60, 28 December 2026. The numbers in brackets are the version in
+Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v61, 28 December 2026. The numbers in brackets are the version in
 which a change first appeared. "Cartridge" marks what only the EasyFlash version has.
 
 ## Cartridge
@@ -169,6 +169,9 @@ In level 1 all pickup carriers also held the same pickup. Now they move, and the
 - **Junkyard:** the drawing of 1988 stays. 18 fires of two sizes burn on the scrap, in 16 pictures: a fluid simulation like the plasma, with
   yellow flames, red tips, dark smoke and glowing scrap below. (v34) Lights run through the wrecked towers, the red warning lamps blink
   and the metal of the crashed ships glints. (cartridge)
+- **The destroyed city, new artwork:** ruins stand where the towers stood: snapped office blocks with shell holes, bare steel skeletons, leaning towers. Behind them the
+  skyline of the dead city in front of a burning horizon, which you fly through. The scrap is concrete grey now instead of light blue. Only the fires
+  move, 22 of them: the lights and lamps on the buildings are gone. Some ruins are one to three characters wider than the old towers. (v61, cartridge)
 - **Red gliders:** their lamps and the glint on top blink, 2 pictures instead of 1.
 - **Spinning ship:** a mistake of 1988 is repaired. One of its pictures was a piece of a cannon, which flashed up once per turn.
   Its real front view was in the game but never shown.
@@ -200,6 +203,8 @@ In level 1 all pickup carriers also held the same pickup. Now they move, and the
 - The body is the drawing of 1988. The arms used to stand still and were cut off at the edge of the picture. Now eight tentacles with real tips sway
   like in water, in 12 pictures. The maw opens and closes in 12 pictures instead of 4.
 - It has an eye that follows the ship and blinks. The original had none.
+- **New body, more tentacles:** a rounded 3D model with wet skin, boils, veins and dripping slime, and 13 tentacles. Nine hold on to the hangar, four feel around. The eye is
+  smaller, deep under its brow, and throbs like an ember. (v61)
 - **It sits at the rear of the giant ship**, where 1988 put it, and the map stops there. (repaired in v60)
 - **New behaviour**, as in the levels before: it aims its shots and fires three at once from the maw. The weak spot is the maw.
   Strength and music are the original's.
@@ -309,6 +314,8 @@ In level 1 all pickup carriers also held the same pickup. Now they move, and the
 - **The hive:** the drawing of 1988 stays, with its green rain. The yellow rings of the towers light up in turns, light runs over the glass rails and the bulbs,
   energy falls through the yellow bars and climbs the arch, green eyes between the bones close and open, the green stings glint, and the skull in the ceiling
   chatters its teeth. (cartridge)
+- **New light in the hive:** every rib, barrel and pod is shaded as a round body under one light from the upper left. The flashing is gone. The pods breathe slowly together and the
+  highlight on them follows, and the skull still chatters its teeth. (v61, cartridge)
 - **Eggs:** they throb before they open, and in the open egg something moves. In 1988 they stood still before and after.
 - **Tadpoles:** the tail beats in 8 pictures instead of 4.
 - **Bubbles:** they wobble once they are grown. In 1988 they stood still.
