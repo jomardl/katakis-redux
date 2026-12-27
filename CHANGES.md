@@ -1,6 +1,6 @@
 # Every change in Katakis Redux
 
-Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v59, 28 December 2026. The numbers in brackets are the version in
+Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v60, 28 December 2026. The numbers in brackets are the version in
 which a change first appeared. "Cartridge" marks what only the EasyFlash version has.
 
 ## Cartridge
@@ -200,7 +200,8 @@ In level 1 all pickup carriers also held the same pickup. Now they move, and the
 - The body is the drawing of 1988. The arms used to stand still and were cut off at the edge of the picture. Now eight tentacles with real tips sway
   like in water, in 12 pictures. The maw opens and closes in 12 pictures instead of 4.
 - It has an eye that follows the ship and blinks. The original had none.
-- **New behaviour**, as in the levels before: it sways, changes height, aims its shots and fires three at once from the maw. The weak spot is the maw.
+- **It sits at the rear of the giant ship**, where 1988 put it, and the map stops there. (repaired in v60)
+- **New behaviour**, as in the levels before: it aims its shots and fires three at once from the maw. The weak spot is the maw.
   Strength and music are the original's.
 - With 2 players, the pictures of the two earlier bosses are put back when the turn changes, because the alien uses their memory.
 
@@ -391,6 +392,8 @@ The first ones were found in a test on MiSTer and a real C64:
   unused, and their place was given away. The turned pictures now lie in the cartridge and are copied when the level starts.
   (since v42, repaired in v56)
 - **The missiles of level 7 became a box of noise** after a few frames of straight flight. (since v36, repaired in v56)
+- **The last boss of level 6 came loose from the giant ship.** The map did not stop at the hangar wall but ran on through the ship, which cost you
+  yours. Now it stops at the same column as in 1988 and the alien stays in its place. (since v35, repaired in v60)
 - **Level 6 could hang.** Its second boss flies past. If you shot it down on the way, the last boss disappeared the moment it came
   and the level never ended. In 1988 the last boss then came already beaten. Now you fight it as usual. (since v35, repaired in v51)
 - **The nose cone stayed on the screen while the ship burned.** It goes away with the hit now.
