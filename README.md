@@ -6,7 +6,7 @@ Bosses, explosions, animation, light and controls are new or reworked, with orig
 
 <p align="center"><img src="images/title.png" width="640" alt="Title screen of Katakis Redux"></p>
 
-Work in progress. This page shows the state of the game, there is nothing to download here.
+Work in progress. The latest cartridge is under **[Releases](https://github.com/jomardl/katakis-redux/releases)**.
 
 **[The full list of changes](CHANGES.md)**, level by level, with the version each one appeared in.
 
