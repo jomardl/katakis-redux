@@ -1,6 +1,6 @@
 # Every change in Katakis Redux
 
-Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v61, 28 December 2026. The numbers in brackets are the version in
+Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v62, 28 December 2026. The numbers in brackets are the version in
 which a change first appeared. "Cartridge" marks what only the EasyFlash version has.
 
 ## Cartridge
@@ -205,6 +205,7 @@ In level 1 all pickup carriers also held the same pickup. Now they move, and the
 - It has an eye that follows the ship and blinks. The original had none.
 - **New body, more tentacles:** a rounded 3D model with wet skin, boils, veins and dripping slime, and 13 tentacles. Nine hold on to the hangar, four feel around. The eye is
   smaller, deep under its brow, and throbs like an ember. (v61)
+- **It spits its stream of slime again**, as in 1988: straight ahead, 150 drops in 12 seconds. This replaces the aimed shots and the three at once. (v62)
 - **It sits at the rear of the giant ship**, where 1988 put it, and the map stops there. (repaired in v60)
 - **New behaviour**, as in the levels before: it aims its shots and fires three at once from the maw. The weak spot is the maw.
   Strength and music are the original's.
