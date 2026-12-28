@@ -1,6 +1,6 @@
 # Every change in Katakis Redux
 
-Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v64, 28 December 2026. The numbers in brackets are the version in
+Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v65, 28 December 2026. The numbers in brackets are the version in
 which a change first appeared. "Cartridge" marks what only the EasyFlash version has.
 
 ## Cartridge
@@ -34,6 +34,8 @@ which a change first appeared. "Cartridge" marks what only the EasyFlash version
 - The area where the ship can be hit is 2 pixels smaller than its picture on every side. Bosses, landscape and shots now cost you the ship only
   where dots really meet, as enemies do since v47. (v64, cartridge)
 - The nose cone stays in its place at the edges of the screen. It used to sink or rise by up to 4 pixels, and its laser came out one row off. (v64, cartridge)
+- The nose cone's laser also shows and hits when the ship is close to the right edge. It used to be drawn and wiped off in the same frame there.
+  The same goes for a cone behind the ship near the left edge. (from 1988, repaired in v65, cartridge)
 
 ## Pickups and satellite
 
