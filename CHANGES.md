@@ -1,6 +1,6 @@
 # Every change in Katakis Redux
 
-Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v63, 28 December 2026. The numbers in brackets are the version in
+Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v64, 28 December 2026. The numbers in brackets are the version in
 which a change first appeared. "Cartridge" marks what only the EasyFlash version has.
 
 ## Cartridge
@@ -29,6 +29,11 @@ which a change first appeared. "Cartridge" marks what only the EasyFlash version
   (75 per second on PAL). An orange "S" adds 0.25, up to 3 (150 per second) after six of them. A brown "S" takes 0.25 off, never below the
   start, as in 1988. There it was 2 at the start, 3 after the first "S" and 4 after the second (100, 150 and 200 per second). (v52, cartridge)
 - Accurate collision detection (v47 +)
+- The ship breaks up when it is hit: three booms while it falls, the hull glows and cracks, breaks in two, and 16 plates tumble apart. Then the
+  fireball with three deeper booms. This replaces the siren and the electric arc. (v64, cartridge)
+- The area where the ship can be hit is 2 pixels smaller than its picture on every side. Bosses, landscape and shots now cost you the ship only
+  where dots really meet, as enemies do since v47. (v64, cartridge)
+- The nose cone stays in its place at the edges of the screen. It used to sink or rise by up to 4 pixels, and its laser came out one row off. (v64, cartridge)
 
 ## Pickups and satellite
 
