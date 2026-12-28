@@ -1,5 +1,7 @@
 # Katakis Redux
 
+> **Note:** I'm not sure about the copyright situation, so this stays up until someone objects.
+
 A mod of **Katakis**, the greatest C64 shmup by Manfred Trenz and Andreas Escher, with epic music by Chris Huelsbeck (Rainbow Arts, 1988).
 Tested on a stock PAL Commodore 64 (EasyFlash cartridge), FPGA and VICE. The levels, enemy waves and music mostly original.
 Bosses, explosions, animation, light and controls are new or reworked, with original bugs fixed.
