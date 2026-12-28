@@ -1,6 +1,6 @@
 # Every change in Katakis Redux
 
-Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v62, 28 December 2026. The numbers in brackets are the version in
+Compared with Katakis for the C64 (Rainbow Arts, 1988). State: v63, 28 December 2026. The numbers in brackets are the version in
 which a change first appeared. "Cartridge" marks what only the EasyFlash version has.
 
 ## Cartridge
@@ -73,6 +73,9 @@ which a change first appeared. "Cartridge" marks what only the EasyFlash version
   - Under the bosses of levels 3, 6, 7 and 11 a line of dots moved along that belonged to no part of them. (since these bosses were redrawn)
   - Single dots that belonged to nothing are gone from the drawings of all twelve.
 - Behind the tank of level 5 stood three white skulls in the landscape. They looked like parts of the boss, and are now scrap metal.
+- **They fire as in 1988 again, with the aimed shots on top.** Ten bosses, levels 2 to 5 and 7 to 12, have their own shot patterns of 1988 back: up to 263 shots in 12
+  seconds, where it was 17 to 27 before. (v63)
+- **Dead shots no longer stay on the screen**, where they stopped the shots of the ship. (v63)
 - Strength, music and the number of hits are unchanged.
 
 ## Level 1
